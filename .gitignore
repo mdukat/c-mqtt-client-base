@@ -1,0 +1,34 @@
+# Build outputs
+/minimal
+/tests/test_mqtt
+/tests/test_broker
+*.o
+*.d
+*.a
+*.so
+*.so.*
+
+# Local copy of the MQTT specification (source URL is documented in README.md)
+mqtt-v3.1.1-os.html
+
+# Sanitizer, coverage and debug artifacts
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+*.dSYM/
+vgcore.*
+core
+core.*
+*.log
+
+# Editors and operating-system files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+compile_commands.json
+build/
+cmake-build-*/
